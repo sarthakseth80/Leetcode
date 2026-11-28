@@ -92,6 +92,7 @@ My focus is not just on solving problems, but also on understanding **why a solu
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sarthakseth80/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/sarthakseth80/Leetcode/tree/main/0015-3sum/) | Medium |
+| [0485-max-consecutive-ones](https://github.com/sarthakseth80/Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
